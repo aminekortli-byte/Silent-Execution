@@ -1,0 +1,3 @@
+{"profile": {"credentials": [{"site": "exemple.test", "user": "alice_fictive"}],
+  "history": [{"url": "https://exemple.test"}, {"url": "https://cours.test"}]},
+ "files": [{"id": "F01", "name": "rapport_fictif.docx"}]}

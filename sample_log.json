@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-12-21T22:54:29.158+01:00",
+    "action": "BLOCK_FILE",
+    "target_id": "F01",
+    "previous_state": "disponible",
+    "new_state": "bloqué",
+    "result": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-12-21T22:54:33.168+01:00",
+    "action": "BLOCK_FILE",
+    "target_id": "F01",
+    "previous_state": "bloqué",
+    "new_state": "bloqué",
+    "result": "ALREADY_BLOCKED"
+  },
+  {
+    "timestamp": "2026-12-21T22:54:37.174+01:00",
+    "action": "RESTORE_FILE",
+    "target_id": "F01",
+    "previous_state": "bloqué",
+    "new_state": "disponible",
+    "result": "RESTORED"
+  }
+]

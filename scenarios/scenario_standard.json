@@ -1,0 +1,4 @@
+{"profile": {"credentials": [{"site": "exemple.test", "user": "alice_fictive"}, {"site": "banque.test", "user": "bob_fictif"}],
+  "cookies": [{"domain": "exemple.test"}, {"domain": "shop.test"}, {"domain": "mail.test"}],
+  "history": [{"url": "https://exemple.test"}, {"url": "https://cours.test"}]},
+ "files": [{"id": "F01", "name": "rapport_fictif.docx"}, {"id": "F02", "name": "photo_fictive.png"}, {"id": "F03", "name": "notes_fictives.txt"}]}
