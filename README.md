@@ -18,6 +18,9 @@ Ouvrir la simulation : bouton **Simulation**, ou taper `77019` puis `=`.
 
 ## Architecture
 - `main.py` : interface ; `simulator.py` : registre, états, compteurs, journal ; `calculator.py` : calcul sans `eval`.
+- `scenarios/scenario_standard.json` : profil complet et 3 fichiers fictifs.
+- `sample_log.json` : journal exporté avec `scenario_missing.json` (lecture du profil,
+  deux blocages de F01, puis restauration).
 
 ## Choix et limites
 - Les fichiers bloqués sont comptés à partir de leur état, pas du nombre de clics.

@@ -1,6 +1,30 @@
 [
   {
-    "timestamp": "2026-12-21T22:54:29.158+01:00",
+    "timestamp": "2026-12-21T23:48:38.355+01:00",
+    "action": "READ_PROFILE",
+    "target_id": "credentials",
+    "previous_state": "non_lu",
+    "new_state": "lu",
+    "result": "SUCCESS (1)"
+  },
+  {
+    "timestamp": "2026-12-21T23:48:38.356+01:00",
+    "action": "READ_PROFILE",
+    "target_id": "cookies",
+    "previous_state": "non_lu",
+    "new_state": "absent",
+    "result": "CATEGORY_ABSENT (0)"
+  },
+  {
+    "timestamp": "2026-12-21T23:48:38.356+01:00",
+    "action": "READ_PROFILE",
+    "target_id": "history",
+    "previous_state": "non_lu",
+    "new_state": "lu",
+    "result": "SUCCESS (2)"
+  },
+  {
+    "timestamp": "2026-12-21T23:48:38.356+01:00",
     "action": "BLOCK_FILE",
     "target_id": "F01",
     "previous_state": "disponible",
@@ -8,7 +32,7 @@
     "result": "SUCCESS"
   },
   {
-    "timestamp": "2026-12-21T22:54:33.168+01:00",
+    "timestamp": "2026-12-21T23:48:38.356+01:00",
     "action": "BLOCK_FILE",
     "target_id": "F01",
     "previous_state": "bloqué",
@@ -16,7 +40,7 @@
     "result": "ALREADY_BLOCKED"
   },
   {
-    "timestamp": "2026-12-21T22:54:37.174+01:00",
+    "timestamp": "2026-12-21T23:48:38.356+01:00",
     "action": "RESTORE_FILE",
     "target_id": "F01",
     "previous_state": "bloqué",
